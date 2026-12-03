@@ -1,15 +1,15 @@
 # SITE CONFIGURATION
 baseurl: ""
-url: "https://CLaRAMAS-workshop.github.io"
+url: "https://claramas-workshop.github.io"
 
 # THEME-SPECIFIC CONFIGURATION
-title: CLaRAMAS Workshop 2026                                    # site's title
+title: CLaRAMAS Workshop 2027                                   # site's title
 description: "Workshop on Causal Learning and Reasoning in Agents and MultiAgent Systems"      # used by search engines
 avatar: assets/img/CLaRAMAS-symbol.svg                         # Empty for no avatar in navbar
 favicon: assets/CLaRAMAS-icon.svg                             # Icon displayed in the tab
 
 # Header and footer text
-header_text: 1st International Workshop on “Causal Learning and Reasoning in Agents and Multiagent Systems” (CLaRAMAS)  # Change Blog header text
+header_text: 2nd International Workshop on "Causal Learning and Reasoning in Agents and Multiagent Systems" (CLaRAMAS)  # Change Blog header text
 header_feature_image: assets/img/header/Paphos-Cyprus.jpg
 header_feature_image_responsive: true
 footer_text: >

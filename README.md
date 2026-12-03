@@ -1,5 +1,5 @@
 
-Website for the **1st International Workshop on Causal Learning and Reasoning in Agents and Multi-Agent Systems (CLaRAMAS)** hosted by [AAMAS 2026](https://cyprusconferences.org/aamas2026/).
+Website for the **2nd International Workshop on Causal Learning and Reasoning in Agents and Multi-Agent Systems (CLaRAMAS)** hosted by [AAMAS 2027](https://warwick.ac.uk/fac/sci/dcs/aamas2027/).
 
 # Structure
 
