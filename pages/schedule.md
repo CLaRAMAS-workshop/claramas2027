@@ -2,35 +2,42 @@
 layout: page
 title: Schedule
 permalink: /schedule/
-feature-img: "assets/img/header/Paphos-Cyprus.jpg"
+feature-img: "assets/img/header/hanoi.jpg"
 tags: [format, schedule, papers, keynotes, posters]
 ---
 
 #### Format
 
-CLaRAMAS is a **1-day workshop** hosted by [AAMAS'26](https://cyprusconferences.org/aamas2026/) taking place on **May 26th** at the [Coral Beach Hotel & Resort](https://coral.com.cy/) in the wonderful city of [Paphos, Cyprus](https://www.visitpafos.org.cy/). 
-Travel information is available from the [dedicated AAMAS'26 page](https://cyprusconferences.org/aamas2026/travel-information/). 
+CLaRAMAS is a **1-day workshop** 
+hosted by [AAMAS'27](https://warwick.ac.uk/fac/sci/dcs/aamas2027/) 
+taking place on ⌛ **Date To Be Announced** ⌛ 
+at the [JW Marriott Hotel Hanoi](https://www.marriott.com/en-us/hotels/hanjw-jw-marriott-hotel-hanoi/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0) 
+in the astonishing city of [Hanoi, Vietnam](https://vietnam.travel/place-to-go/red-river-delta/ha-noi/). 
+Travel information is available from the [dedicated AAMAS'27 page](https://warwick.ac.uk/fac/sci/dcs/aamas2027/attendance/). 
 
-The workshop features the following activities: 
-  * **1 invited talk** by Prof. [Emiliano Lorini](https://www.irit.fr/~Emiliano.Lorini/), leading expert in causal reasoning and engineering of agent systems 
-(morning) 
+The specific workshop activities will be announced as soon as possible,
+but will feature: 
+  * **invited talks** by leading expert in causal learning, reasoning, and/or engineering of agent systems
   * **oral presentations** for all the accepted full and short papers 
 split into topic-based sessions spanning both the morning and the afternoon, 
 and each followed by a Q&A window 
-  * **2 poster sessions** for papers accepted as extended abstracts (see the [submission](/claramas2026/submission) page), 
+  * **poster sessions** for papers accepted as extended abstracts (see the [submission](/claramas2026/submission) page), 
 planned during the coffee breaks
-  * a working activity with **focus groups** assembled during the day, depending on participants' interests
+
+<!--* a working activity with **focus groups** assembled during the day, depending on participants' interests
 (scheduled dynamically, but most probably at the end of the afternoon session)
 
 The focus groups have separate, "hands-on" brainstorming sessions 
 meant to pinpoint the most promising research directions to be pursued within the AAMAS community, 
 the most pressing challenges to be dealt with, 
 and the open issues still needing clarification, 
-with the aim of **collaboratively drafting a white paper on causal learning and reasoning in agents and MAS**.  
+with the aim of **collaboratively drafting a white paper on causal learning and reasoning in agents and MAS**.-->  
 
 #### Schedule
 
-**The workshop takes place in room APHRODITE A.**
+🚧 To Be Announced 🚧
+
+<!--**The workshop takes place in room APHRODITE A.**
 
 The table below reports the bird's-eye view schedule of the workshop, 
 indicating the time slots during which the different activities will happen.
@@ -74,4 +81,4 @@ The table below further details which paper is allocated to which slot.
 | Value Identifiable, Credit Not: A Credit-First Identifiability Frontier for Confounded Sequential Decision-Making                       | Full papers II   | 14:00       | Teresa Zhang                                                                              |
 | [Reproducing and Extending Counterfactual Data Augmentation: A Study on Causal Identifiability and Stability in Reinforcement Learning](https://openreview.net/pdf?id=kHAnYGD1Sq)   | Full papers II   | 14:25       | Shilpa Noushad; Sajan Kumar; Pratyush uppuluri                                            |
 | [CoACT: Coordination via Aligned Centralized Training in Multi-Agent Reinforcement Learning](https://openreview.net/pdf?id=Oc0QipuIV0)                                              | Full papers II   | 14:50       | Oussama Azizi; Frans A Oliehoek; Matthijs T. J. Spaan                                     |
-
+-->

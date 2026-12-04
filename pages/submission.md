@@ -2,13 +2,13 @@
 layout: page
 title: Submission
 permalink: /submission/
-feature-img: "assets/img/header/Paphos-Cyprus.jpg"
+feature-img: "assets/img/header/hanoi.jpg"
 tags: [submission, review, proceedings, publication, papers, keynotes, posters]
 ---
 
 #### Submission
 
-The submission link is [https://openreview.net/group?id=ifaamas.org/AAMAS/2026/Workshop/CLaRAMAS](https://openreview.net/group?id=ifaamas.org/AAMAS/2026/Workshop/CLaRAMAS).
+The submission link is 🚧 To Be Announced 🚧 
 
 CLaRAMAS welcomes 3 kinds of submission:
 
@@ -18,16 +18,16 @@ CLaRAMAS welcomes 3 kinds of submission:
 
 Papers should be written in English,
 formatted according to [Springer LNCS guidelines and template](https://www.springer.com/gp/computer-science/lncs/conference-proceedings-guidelines),  
-and be submitted as a single PDF document on [OpenReview](https://openreview.net/group?id=ifaamas.org/AAMAS/2026/Workshop/CLaRAMAS).
+and be submitted as a single PDF document on EasyChair (🔜 direct link will be made available). 
 
 **The use of LaTeX is mandatory**.
 ❌ Excessive use of typesetting tricks to fit into the page limits is not admissible and will result in desk reject.
 ❌ Modifications to the style files or any of the layout parameters will also result in desk reject.
 
-**All authors are required to have OpenReview profiles**. 
+<!--**All authors are required to have OpenReview profiles**. 
 Since these can take some time to obtain, 
 please crate them well in advance (1 week before submission). 
-*Altering authors after the submission deadline is not allowed.*
+*Altering authors after the submission deadline is not allowed.*-->
 
 🤖 If you have used **generative AI** in the preparation of your paper, 
 please read [AAMAS policy](https://cyprusconferences.org/aamas2026/policy-on-ai-assisted-technologies/), that CLaRAMAS adopts, too.
@@ -87,14 +87,14 @@ by the early registration deadline
 with the intention of presenting the paper *in person* at CLaRAMAS. 
 **This is a prerequisite for your paper being included in CLaRAMAS post-proceedings**. 
 
-Remote presentation of accepted papers will be considered 
+<!---Remote presentation of accepted papers will be considered 
 only in exceptional circumstances and on an individual basis:
-[ask to us organisers](mailto:stefano.mariani@unimore.it).
+[ask to us organisers](mailto:stefano.mariani@unimore.it).-->
 
 📢 Stay tuned 📢 for additional information regarding the expected timeline and workflow.
 
-Additionally, *all* accepted papers (including extended abtracts), 
-along with reviews, will be **publicly available on OpenReview**. 
+<!--Additionally, *all* accepted papers (including extended abtracts), 
+along with reviews, will be **publicly available on OpenReview**.--> 
 
 #### Important dates
 
@@ -122,9 +122,9 @@ For example, it is not recommended to relegate most of the proofs of theoretical
 
 ❗ Authors must ensure that supplementary material does not compromise the **anonymity** of submissions. ❗
 
-Supplementary material should be submitted as a single zip file, 
+<!--Supplementary material should be submitted as a single zip file, 
 that should not exceed 25MB, 
-or included as an appendix in the pdf of the main paper itself. 
+or included as an appendix in the pdf of the main paper itself.--> 
 
 ⚠️ CLaRAMAS will not publish non-textual supplementary material ⚠️. 
 Nevertheless, the readers of published papers should have access to the same information as the reviewers. 
