@@ -2,19 +2,19 @@
 layout: page
 title: Committees
 permalink: /committees/
-feature-img: "assets/img/header/Paphos-Cyprus.jpg"
+feature-img: "assets/img/header/hanoi.jpg"
 tags: [organising committee, technical program committee, people]
 ---
 
 #### Organising Committee
 
-The **1st International Workshop on "Causal Learning and Reasoning in Agents and Multiagent Systems" (CLaRAMAS)**
+The **2nd International Workshop on "Causal Learning and Reasoning in Agents and Multiagent Systems" (CLaRAMAS)**
 is organised by 
 
 <table>
     <tr>
         <td width="25%"><img src="../assets/img/people/stefano_mariani.png"></td>
-        <td width="60%">Dr. <strong>Stefano Mariani</strong> 👋<br>
+        <td width="60%">Prof. <strong>Stefano Mariani</strong> 👋<br>
             <em>Department of Science and Methods of Engineering</em> <br> 
             <em>University of Modena and Reggio Emilia</em> <br>
             Reggio Emilia, Italy</td>
@@ -29,7 +29,7 @@ is organised by
         <td width="15%"> 🌐 <a href="https://www.dfki.de/en/web/about-us/employee/person/anme08">website</a> <br> 
             📫 <a href="mailto:andre.meyer-vitali@dfki.de">email</a> </td>
     </tr>
-    <tr>
+    <!---<tr>
         <td width="25%"><img src="../assets/img/people/julien_siebert.jpeg"></td>
         <td width="60%">Dr. <strong>Julien Siebert</strong> 👋<br>
             <em>Data Science Department</em> <br>
@@ -37,7 +37,7 @@ is organised by
             Kaiserslautern, Germany</td>
         <td width="15%"> 🌐 <a href="https://www.iese.fraunhofer.de/blog/author/julien-siebert/">website</a> <br> 
             📫 <a href="mailto:julien.siebert@iese.fraunhofer.de">email</a> </td>
-    </tr>
+    </tr>-->
     <tr>
         <td width="25%"><img src="../assets/img/people/mehdi_dastani.jpeg" width="120%"></td>
         <td width="60%">Prof. <strong>Mehdi Dastani</strong> 👋<br>
@@ -47,6 +47,15 @@ is organised by
         <td width="15%"> 🌐 <a href="https://www.uu.nl/staff/MMDastani">website</a> <br> 
             📫 <a href="mailto:m.m.dastani@uu.nl">email</a> </td>
     </tr>
+    <tr>
+        <td width="25%"><img src="../assets/img/people/frnaco.jpg" width="120%"></td>
+        <td width="60%">Prof. <strong>Franco Zambonelli</strong> 👋<br>
+            <em>Department of Science and Methods of Engineering</em> <br> 
+            <em>University of Modena and Reggio Emilia</em> <br>
+            Reggio Emilia, Italy</td>
+        <td width="15%"> 🌐 <a href="https://unimore.unifind.cineca.it/get/person/014484">website</a> <br> 
+            📫 <a href="mailto:franco.zambonelli@unimore.it">email</a> </td>
+    </tr>
 </table>
 
 #### Technical Program Committee
@@ -55,7 +64,7 @@ The **Technical Program Committee** members are
 
 | Name                      | Affiliation                            | Country     |
 |---------------------------|----------------------------------------|-------------|
-| Franco Zambonelli         | University of Modena and Reggio Emilia | Italy       |
+| Julien Siebert         | Fraunhofer Institute for Experimental Software Engineering | Germany       |
 | Alessandro Ricci          | University of Bologna                  | Italy       |
 | Ada Diaconescu            | Telecom Paris                          | France      |
 | Roxana Rădulescu          | Utrecht University                     | Netherlands |
