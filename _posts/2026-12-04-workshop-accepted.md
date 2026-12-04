@@ -7,8 +7,8 @@ categories: blog
 ---
 
 Welcome to the  
-**1st International Workshop on "Causal Learning and Reasoning in Agents and Multiagent Systems" (CLaRAMAS)**,
-hosted by the [25th International Conference on Agents and Multiagent Systems (AAMAS)](https://cyprusconferences.org/aamas2026/) ☺️
+**2nd International Workshop on "Causal Learning and Reasoning in Agents and Multiagent Systems" (CLaRAMAS)**,
+hosted by the [26th International Conference on Agents and Multiagent Systems (AAMAS)](https://warwick.ac.uk/fac/sci/dcs/aamas2027/) ☺️
 
 🍾 The workshop has been officially accepted by AAMAS Workshop Chairs 🥂
 

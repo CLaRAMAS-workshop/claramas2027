@@ -10,7 +10,7 @@ favicon: assets/CLaRAMAS-icon.svg                             # Icon displayed i
 
 # Header and footer text
 header_text: 2nd International Workshop on "Causal Learning and Reasoning in Agents and Multiagent Systems" (CLaRAMAS)  # Change Blog header text
-header_feature_image: assets/img/header/Paphos-Cyprus.jpg
+header_feature_image: assets/img/header/hanoi.jpg
 header_feature_image_responsive: true
 footer_text: >
   Powered by <a href="https://jekyllrb.com/">Jekyll</a> with <a href="https://github.com/sylhare/Type-on-Strap">Type on Strap</a>
