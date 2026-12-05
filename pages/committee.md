@@ -75,7 +75,6 @@ The **Technical Program Committee** members are
 | Vahid Yazdanpanah         | University of Southampton              | UK          |
 | Sander Beckers            | University College London              | UK          |
 | Rodica G. Mihai           | NORCE Energy                           | Norway      |
-| Onn Shehory               | Bar Ilan University                    | Israel      |
 | Michael Thielscher        | University of New South Wales          | Australia   |
 | Ann Nowé                  | Vrije Universiteit Brussel             | Belgium     |
 | Carles Sierra             | Spanish National Research Council      | Spain       |
